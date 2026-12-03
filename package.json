@@ -11,7 +11,8 @@
 		"format": "oxfmt",
 		"lint": "oxlint",
 		"check": "oxfmt && oxlint --fix",
-		"actionlint": "docker run --rm -v \"$(pwd):$(pwd)\" -w \"$(pwd)\" rhysd/actionlint"
+		"actionlint": "docker run --rm -v \"$(pwd):$(pwd)\" -w \"$(pwd)\" rhysd/actionlint",
+		"lint-tsc": "tsc --noEmit"
 	},
 	"dependencies": {
 		"mermaid": "^12.3.0",

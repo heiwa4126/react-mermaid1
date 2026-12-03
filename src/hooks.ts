@@ -9,7 +9,7 @@ export function useCtrlEnter(callback: () => void, dependencies: any[] = []) {
 				callback();
 			}
 		},
-		[callback],
+		[callback]
 	);
 
 	useEffect(() => {

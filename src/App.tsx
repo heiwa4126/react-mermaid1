@@ -9,7 +9,7 @@ const links = [
 	{ to: "/4", text: "Mermaidを入力/更新してみる" },
 	{ to: "/3", text: "プルダウンで更新できるかテスト" },
 	{ to: "/2", text: "サンプルその2 - 上のテキストが下の図になる" },
-	{ to: "/1", text: "サンプルその1 - Mermaidとはこういうやつ" },
+	{ to: "/1", text: "サンプルその1 - Mermaidとはこういうやつ" }
 ];
 
 function App() {

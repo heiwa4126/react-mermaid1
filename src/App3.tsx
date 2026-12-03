@@ -9,7 +9,7 @@ const mcodes: SelectData<string>[] = [
 	{ data: m1, label: "フロー図" },
 	{ data: m2, label: "ガントチャート(英語)" },
 	{ data: m2j, label: "ガントチャート(日本語)" },
-	{ data: m3, label: "パイチャート" },
+	{ data: m3, label: "パイチャート" }
 ];
 const initialIdx = 2;
 // #endregion
